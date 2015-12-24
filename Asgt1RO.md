@@ -1,17 +1,11 @@
----
-title: Assignment 1: resource domain/genre description
-author: Dave Dubin
-date: December 20, 2015
----
+# Assignment 1: resource domain/genre description
 
-# Assignment 1: resource domain/genre description {#Asgt1 .task}
-
-## Rationale {.context}
+## Rationale
 The aim of this assignment is to help you relate the
 topics in our readings and discussions to concrete examples that you
 can explore in the homework assignments.
 
-## Before you begin {.prereq}
+## Before you begin
 In the next assignment, you will select ten (cultural or natural) resources of
 your choice for analysis and description. 
 Before doing so, give some
@@ -45,12 +39,12 @@ promising domains include:
 - Young adult novels
 - Mollusc shells
 
-## Tasks {.steps}
+## Tasks
 
 1. Write a 1–3 page justification, focusing on the
    characteristics of the domain or genre that you believe will make our
    later exercises instructive for you.
 
-## Deliverable {.result}
-## Outcomes for this assignment {.postreq}
-## Section {.section}
+## Deliverable 
+## Outcomes for this assignment
+## Section
