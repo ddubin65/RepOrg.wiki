@@ -47,4 +47,3 @@ promising domains include:
 
 ## Deliverable 
 ## Outcomes for this assignment
-## Section
